@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="Utf-8">
+        <title>Delete task</title>
+    </head>
+    <body>
+        <h1>Удалить задачу</h1>
+        <p><b>{{task.title}}</b></p>
+        <p>{{task.text}}</p>
+
+        <form method="post">
+            {% csrf_token %}
+            <button type="submit">Да,удалить</button>
+            <a href="{% url 'tasks:list' %}">Отмена</a>
+        </form>
+        
+        
+    </body>
+</html>
